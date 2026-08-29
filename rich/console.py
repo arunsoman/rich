@@ -2237,9 +2237,11 @@ class Console:
                 Defaults to ``False``.
 
         """
-        text = self.export_text(clear=clear, styles=styles)
+        text = self.export_text(clear=False, styles=styles)
         with open(path, "w", encoding="utf-8") as write_file:
             write_file.write(text)
+        if clear:
+            del self._record_buffer[:]
 
     def export_html(
         self,
