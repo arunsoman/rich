@@ -119,3 +119,6 @@ benchmarks/env/
 benchmarks/html/
 
 sandbox/
+.cie/
+.venv/
+.forge/
